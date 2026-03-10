@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|C:\\Users\\zareq\\source\\repos\\SenAgriculture\\senagriculture\\models\\agriculturecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|solutionrelative:senagriculture\\models\\agriculturecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|c:\\users\\zareq\\source\\repos\\senagriculture\\senagriculture\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|solutionrelative:senagriculture\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|C:\\Users\\zareq\\source\\repos\\SenAgriculture\\senagriculture\\views\\frmlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|solutionrelative:senagriculture\\views\\frmlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|C:\\Users\\zareq\\source\\repos\\SenAgriculture\\senagriculture\\models\\operations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84B0DDC9-A1DF-48C8-98B4-4B1C653B0ABA}|SenAgriculture\\SenAgriculture.csproj|solutionrelative:senagriculture\\models\\operations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 251,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgricultureContext.cs",
+              "DocumentMoniker": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\Models\\AgricultureContext.cs",
+              "RelativeDocumentMoniker": "SenAgriculture\\Models\\AgricultureContext.cs",
+              "ToolTip": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\Models\\AgricultureContext.cs",
+              "RelativeToolTip": "SenAgriculture\\Models\\AgricultureContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:44:07.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\App.config",
+              "RelativeDocumentMoniker": "SenAgriculture\\App.config",
+              "ToolTip": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\App.config",
+              "RelativeToolTip": "SenAgriculture\\App.config",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-10T07:46:17.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLieu.cs",
+              "DocumentMoniker": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\Views\\frmLieu.cs",
+              "RelativeDocumentMoniker": "SenAgriculture\\Views\\frmLieu.cs",
+              "ToolTip": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\Views\\frmLieu.cs",
+              "RelativeToolTip": "SenAgriculture\\Views\\frmLieu.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAADwv48AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:38:03.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Operations.cs",
+              "DocumentMoniker": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\Models\\Operations.cs",
+              "RelativeDocumentMoniker": "SenAgriculture\\Models\\Operations.cs",
+              "ToolTip": "C:\\Users\\zareq\\source\\repos\\SenAgriculture\\SenAgriculture\\Models\\Operations.cs",
+              "RelativeToolTip": "SenAgriculture\\Models\\Operations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T07:37:24.052Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 149,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
